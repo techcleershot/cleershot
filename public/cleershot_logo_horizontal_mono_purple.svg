@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="300" viewBox="0 0 1400 300" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A00FF"/>
+      <stop offset="100%" stop-color="#B85CFF"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7A2AEF"/>
+      <stop offset="100%" stop-color="#C57BFF"/>
+    </linearGradient>
+    
+  </defs>
+
+  <circle cx="150" cy="150" r="120" fill="#7A2AEF"/>
+  <polyline points="100,190 150,140 200,190" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="100,145 150,95 200,145"  fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="320" y="187" font-family="Space Grotesk, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="160" font-weight="700" fill="#7A2AEF" letter-spacing="0.5"> Cleershot </text>
+
+</svg>

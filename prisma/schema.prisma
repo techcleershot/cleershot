@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       String @id @default(dbgenerated("gen_random_uuid()")) @db.VarChar
+  username String @unique(map: "users_username_unique")
+  password String
+
+  @@map("users")
+}
+
+model ContactSubmission {
+  id         String    @id @default(dbgenerated("gen_random_uuid()")) @db.VarChar
+  name       String
+  email      String
+  company    String?
+  website    String?
+  services   String[]
+  message    String?
+  referral   String?
+  createdAt DateTime? @default(now()) @db.Timestamp(6)
+  phone      String?
+
+  @@map("contact_submissions")
+}
+
+model CareerApplication {
+  id         String    @id @default(dbgenerated("gen_random_uuid()")) @db.VarChar
+  name       String
+  email      String
+  phone      String?
+  experience String?
+  area       String
+  portfolio  String?
+  message    String?
+  createdAt DateTime? @default(now()) @db.Timestamp(6)
+
+  @@map("career_applications")
+}
