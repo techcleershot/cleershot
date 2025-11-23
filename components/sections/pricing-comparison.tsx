@@ -114,7 +114,7 @@ export default function PricingComparison() {
               </ul>
 
               <Button 
-                onClick={() => window.open('https://calendly.com/nimit-cleershot/30min', '_blank')}
+                onClick={() => window.open('https://calendly.com/nimit-Clearshot/30min', '_blank')}
                 className={`w-full ${plan.buttonColor} text-white`}
               >
                 Book Consultation

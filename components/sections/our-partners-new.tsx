@@ -138,7 +138,7 @@
 //       <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 bg-clip-text text-transparent leading-tight">
 //         Friends of{" "}
 //         <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-//           Cleershot
+//           Clearshot
 //         </span>
 //       </h2>
       

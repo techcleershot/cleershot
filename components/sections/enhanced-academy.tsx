@@ -71,7 +71,7 @@ export default function AcademyTabs() {
             {/* <div className="flex items-center gap-4 mb-4">
               <AcademyLogo size="sm" className="w-14 h-14" />
               <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-purple-300 via-pink-400 to-purple-500">
-                Cleershot Academy
+                Clearshot Academy
               </h1>
             </div> */}
             <div className="flex items-center gap-3 mb-8 justify-center lg:justify-start sm:justify-start">
@@ -88,7 +88,7 @@ export default function AcademyTabs() {
                            bg-gradient-to-r from-purple-300 via-pink-400 to-purple-500
                            leading-tight"
               >
-                Cleershot Academy
+                Clearshot Academy
               </h1>
             </div>
 
@@ -340,7 +340,7 @@ export default function AcademyTabs() {
       window.location.href = "/genai-trainings";
     } else {
       // External Calendly link for others
-      window.open("https://calendly.com/nimit-cleershot/30min", "_blank");
+      window.open("https://calendly.com/nimit-Clearshot/30min", "_blank");
     }
   }}
 >
@@ -352,7 +352,7 @@ export default function AcademyTabs() {
                     {/* <Button
             variant="outline"
             className="rounded-full px-5 py-3 text-sm border-white/30 text-white hover:bg-white/6"
-            onClick={() => window.open("https://calendly.com/nimit-cleershot/strategy", "_blank")}
+            onClick={() => window.open("https://calendly.com/nimit-Clearshot/strategy", "_blank")}
           >
             Contact Sales
           </Button> */}
@@ -375,7 +375,7 @@ export default function AcademyTabs() {
             className="rounded-full px-10 py-5 text-lg font-semibold shadow-lg bg-gradient-to-r from-pink-600 via-purple-700 to-pink-700 text-white hover:scale-105 transition-transform"
             onClick={() =>
               window.open(
-                "https://calendly.com/nimit-cleershot/30min",
+                "https://calendly.com/nimit-Clearshot/30min",
                 "_blank"
               )
             }

@@ -216,13 +216,13 @@ export default function CareerForm() {
               
               <div>
                 <Label htmlFor="career-message" className="text-sm font-semibold text-gray-700 dark:text-gray-300">
-                  Why Cleershot? *
+                  Why Clearshot? *
                 </Label>
                 <Textarea
                   id="career-message"
                   {...register("message")}
                   rows={4}
-                  placeholder="Tell us what excites you about joining Cleershot and how you can contribute to our mission..."
+                  placeholder="Tell us what excites you about joining Clearshot and how you can contribute to our mission..."
                   className="mt-2 resize-none"
                 />
                 {errors.message && (

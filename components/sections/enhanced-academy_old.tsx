@@ -90,7 +90,7 @@
 //           <div className="flex sm:flex-row items-center justify-center gap-4 mb-6">
 //             <AcademyLogo size="sm" className="w-20 h-20 sm:w-30 h-30" />
 //             <h1 className="text-2xl sm:text-4xl font-bold tracking-tight bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
-//               Cleershot Academy
+//               Clearshot Academy
 //             </h1>
 //           </div>
 //           <p className="text-body-medium text-white/80 max-w-3xl mx-auto">
@@ -170,7 +170,7 @@
 //           <Button
 //             onClick={() =>
 //               window.open(
-//                 "https://calendly.com/nimit-cleershot/30min",
+//                 "https://calendly.com/nimit-Clearshot/30min",
 //                 "_blank"
 //               )
 //             }

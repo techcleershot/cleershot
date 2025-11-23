@@ -37,11 +37,11 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "GenAI Training for Enterprises - Transform Your Teams | Cleershot",
+  title: "GenAI Training for Enterprises - Transform Your Teams | Clearshot",
   description:
     "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications. 90% role relevance, 94% satisfaction rate.",
   openGraph: {
-    title: "GenAI Training for Enterprises - Cleershot",
+    title: "GenAI Training for Enterprises - Clearshot",
     description:
       "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications.",
     images: ["/training-session-1.jpg"],
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GenAI Training for Enterprises - Cleershot",
+    title: "GenAI Training for Enterprises - Clearshot",
     description:
       "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications.",
     images: ["/training-session-1.jpg"],
@@ -1691,19 +1691,19 @@ export default function GenAITrainings() {
           "aria-label": "Schedule a meeting with Nimit Kathuria",
         },
         {
-          href: "mailto:nimit@cleershot.com",
+          href: "mailto:nimit@clearshot.com",
           variant: "secondary",
           text: "Write to Us",
           icon: <Mail className="w-6 h-6" aria-hidden="true" />,
           "data-testid": "button-write-us",
-          "aria-label": "Send email to nimit@cleershot.com",
+          "aria-label": "Send email to nimit@clearshot.com",
         },
       ]}
       contactInfo={[
         {
           icon: <Mail className="w-5 h-5" aria-hidden="true" />,
-          href: "mailto:nimit@cleershot.com",
-          text: "nimit@cleershot.com",
+          href: "mailto:nimit@clearshot.com",
+          text: "nimit@clearshot.com",
         },
         {
           icon: <Phone className="w-5 h-5" aria-hidden="true" />,

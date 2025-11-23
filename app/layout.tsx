@@ -33,21 +33,21 @@ const grotesk = Space_Grotesk({
   display: "swap" 
 })
 export const metadata: Metadata = {
-  title: "Cleershot - Modern Marketing & Training Agency",
+  title: "Clearshot - Modern Marketing & Training Agency",
   description:
-    "Get a Cleershot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
+    "Get a Clearshot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
   openGraph: {
     type: "website",
-    url: "https://cleershot.com",
-    title: "Cleershot - Modern Marketing & Training Agency",
+    url: "https://Clearshot.com",
+    title: "Clearshot - Modern Marketing & Training Agency",
     description:
-      "Get a Cleershot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
+      "Get a Clearshot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cleershot - Modern Marketing & Training Agency",
+    title: "Clearshot - Modern Marketing & Training Agency",
     description:
-      "Get a Cleershot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
+      "Get a Clearshot at growth, one day at a time. No hacks. No shortcuts. Modern marketing agency offering fractional CMO services, performance marketing, creative strategy, and GenAI training.",
   },
   icons: {
     icon: [

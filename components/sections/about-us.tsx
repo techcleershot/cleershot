@@ -1,69 +1,3 @@
-// "use client"
-// import { motion } from "framer-motion";
-// import { Button } from "@/components/ui/button";
-// import { Linkedin } from "lucide-react";
-// import Image from "next/image";
-
-// export default function AboutUs() {
-//   return (
-//     <section className="py-20 bg-white" id="about">
-//       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-//         <motion.div 
-//           className="text-center mb-16"
-//           initial={{ opacity: 0, y: 30 }}
-//           animate={{ opacity: 1, y: 0 }}
-//           transition={{ duration: 0.8 }}
-//         >
-//           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground-dark">
-//             About Us
-//           </h2>
-//         </motion.div>
-
-//         <div className="max-w-4xl mx-auto">
-//           <motion.div
-//             initial={{ opacity: 0, y: 30 }}
-//             animate={{ opacity: 1, y: 0 }}
-//             transition={{ duration: 0.8, delay: 0.2 }}
-//             className="bg-gradient-to-r from-purple-50 to-blue-50 rounded-3xl p-8 lg:p-12"
-//           >
-//             <div className="flex flex-col lg:flex-row items-center gap-8">
-//               <div className="flex-shrink-0">
-//                 <div className="relative w-48 h-48 rounded-full bg-gradient-to-r from-primary to-accent-purple p-2">
-//                   <Image 
-//                     src="/nimit-profile.jpg"
-//                     alt="Nimit Kathuria"
-//                     fill
-//                     className="p-2 w-full h-full rounded-full object-cover"
-//                   />
-//                 </div>
-//               </div>
-              
-//               <div className="flex-1 text-center lg:text-left">
-//                 <h3 className="text-3xl font-bold text-foreground-dark mb-4">
-//                   Nimit Kathuria
-//                 </h3>
-//                 <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-//                   I am Nimit, the founder of Cleershot, with over 14 years of experience in marketing & strategy. 
-//                   I am an ISB alum, and I've helped 50+ brands scale their marketing operations through data-driven 
-//                   strategies, fractional leadership, and cutting-edge GenAI implementation. My passion lies in 
-//                   creative branding, content marketing and building systems that create sustainable, measurable 
-//                   growth for ambitious companies.
-//                 </p>
-//                 <Button
-//                   onClick={() => window.open('https://www.linkedin.com/in/nimitkathuria/', '_blank')}
-//                   className="bg-[#0077B5] hover:bg-[#005885] text-white"
-//                 >
-//                   <Linkedin className="w-4 h-4 mr-2" />
-//                   Connect on LinkedIn
-//                 </Button>
-//               </div>
-//             </div>
-//           </motion.div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
 "use client";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -75,13 +9,13 @@ export default function AboutUs() {
     {
       name: "Nimit Kathuria",
       image: "/nimit-profile.jpg",
-      bio: "Nimit Kathuria is the founder of Cleershot, with 14+ years of experience in marketing, brand strategy, and growth. An ISB alum, he has worked with 50+ brands to scale their marketing operations through data-driven strategies, fractional leadership, and GenAI-led execution. His expertise spans creative branding, content marketing, and building systems that drive sustainable, measurable growth.",
+      bio: "Nimit Kathuria is the founder of Clearshot, with 14+ years of experience in marketing, brand strategy, and growth. An ISB alum, he has worked with 50+ brands to scale their marketing operations through data-driven strategies, fractional leadership, and GenAI-led execution. His expertise spans creative branding, content marketing, and building systems that drive sustainable, measurable growth.",
       linkedin: "https://www.linkedin.com/in/nimitkathuria/",
     },
     {
       name: "Vikramjit Chadda",
       image: "/vikramjit-chadda.jpg",
-      bio: "Vikramjit Chadda is an award-winning creative director and co-founder of Cleershot. He's a brand strategist and creative leader with 14+ years of experience across agencies (JWT, Mudra, McCann) and startups (Ola, Target, FoundIt). He has led brand and communication strategy for marquee names such as Naturals, RCB, The Hindu, Ola Electric, Target, Johnnie Walker, Peter England, Bharat Benz, and Licious, blending creative excellence with business impact.",
+      bio: "Vikramjit Chadda is an award-winning creative director and co-founder of Clearshot. He's a brand strategist and creative leader with 14+ years of experience across agencies (JWT, Mudra, McCann) and startups (Ola, Target, FoundIt). He has led brand and communication strategy for marquee names such as Naturals, RCB, The Hindu, Ola Electric, Target, Johnnie Walker, Peter England, Bharat Benz, and Licious, blending creative excellence with business impact.",
       linkedin: "https://www.linkedin.com/in/vikramthewriter/",
     },
   ];

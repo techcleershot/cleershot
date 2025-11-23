@@ -36,11 +36,11 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "GenAI Training for Enterprises - Transform Your Teams | Cleershot",
+  title: "GenAI Training for Enterprises - Transform Your Teams | Clearshot",
   description:
     "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications. 90% role relevance, 94% satisfaction rate.",
   openGraph: {
-    title: "GenAI Training for Enterprises - Cleershot",
+    title: "GenAI Training for Enterprises - Clearshot",
     description:
       "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications.",
     images: ["/training-session-1.jpg"],
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GenAI Training for Enterprises - Cleershot",
+    title: "GenAI Training for Enterprises - Clearshot",
     description:
       "Transform your workforce with enterprise GenAI training. 3-day hands-on program covering AI fundamentals, no-code tools, and real-world applications.",
     images: ["/training-session-1.jpg"],
@@ -96,7 +96,7 @@ export default function GenAITrainings() {
                 <>
                   <span className="inline-flex items-center px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium">
                     <Brain className="w-4 h-4 mr-2" aria-hidden="true" />
-                    GenAI Trainings by Cleershot
+                    GenAI Trainings by Clearshot
                   </span>
                   <h1
                     className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight"
@@ -157,7 +157,7 @@ export default function GenAITrainings() {
                 <>
                   <span className="inline-flex items-center px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-4">
                     <Brain className="w-4 h-4 mr-2" aria-hidden="true" />
-                    GenAI Trainings by Cleershot
+                    GenAI Trainings by Clearshot
                   </span>
 
                   <h1
@@ -1001,7 +1001,7 @@ export default function GenAITrainings() {
                   "aria-label": "Schedule a meeting with Nimit Kathuria",
                 },
                 {
-                  href: "mailto:nimit@cleershot.com",
+                  href: "mailto:nimit@Clearshot.com",
                   className:
                     "bg-white hover:bg-gray-50 text-foreground-dark border-2 border-primary/20 px-8 py-6 rounded-2xl font-semibold text-lg flex items-center justify-center gap-3 transition-all hover:shadow-xl group",
                   text: "Write to Us",
@@ -1012,14 +1012,14 @@ export default function GenAITrainings() {
                     />
                   ),
                   "data-testid": "button-write-us",
-                  "aria-label": "Send email to nimit@cleershot.com",
+                  "aria-label": "Send email to nimit@Clearshot.com",
                 },
               ]}
               contactInfo={[
                 {
                   icon: <Mail className="w-5 h-5" aria-hidden="true" />,
-                  href: "mailto:nimit@cleershot.com",
-                  text: "nimit@cleershot.com",
+                  href: "mailto:nimit@Clearshot.com",
+                  text: "nimit@Clearshot.com",
                 },
                 {
                   icon: <Phone className="w-5 h-5" aria-hidden="true" />,

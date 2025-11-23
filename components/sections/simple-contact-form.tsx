@@ -243,7 +243,7 @@
 //               Book a 30-minute strategy call with Nimit to discuss your marketing challenges and opportunities.
 //             </p>
 //             <Button
-//               onClick={() => window.open('https://calendly.com/nimit-cleershot/30min', '_blank')}
+//               onClick={() => window.open('https://calendly.com/nimit-Clearshot/30min', '_blank')}
 //               size="lg"
 //               className="bg-accent-purple hover:bg-accent-purple/90 text-white px-8 py-4 text-lg rounded-full shadow-lg"
 //             >
@@ -561,7 +561,7 @@ export default function SimpleContactForm() {
                 Book a 30-minute strategy call to discuss your marketing challenges and opportunities.
               </p>
               <Button
-                onClick={() => window.open('https://calendly.com/nimit-cleershot/30min', '_blank')}
+                onClick={() => window.open('https://calendly.com/nimit-Clearshot/30min', '_blank')}
                 className="w-full bg-white text-purple-600 hover:bg-gray-50 h-12 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
               >
                 Book a Call

@@ -1,6 +1,8 @@
 "use client"
 import { motion } from "framer-motion";
 import { Linkedin, Twitter, Facebook, Instagram, Youtube, Mail, Phone } from "lucide-react";
+import Logo from "@/components/ui/logo";
+
 
 const socialLinks = [
   { icon: Linkedin, href: "#", label: "LinkedIn" },
@@ -45,7 +47,14 @@ export default function Footer() {
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: true }}
           >
-            <div className="text-3xl font-bold text-white mb-4">Cleershot</div>
+            <div className="mb-4">
+              <Logo 
+                variant="horizontal" 
+                size="xxl" 
+                className="text-white -ml-2"
+                style={{ textShadow: "0 2px 4px rgba(0,0,0,0.3)" }}
+              />
+            </div>
             <p className="text-gray-400 leading-relaxed mb-6 max-w-md">
               A modern marketing and training agency that helps brands grow thoughtfully and measurably. No hacks. No shortcuts.
             </p>
@@ -96,7 +105,7 @@ export default function Footer() {
             <div className="space-y-3">
               <p className="flex items-center">
                 <Mail className="w-5 h-5 mr-3 text-primary-400" />
-                hello@cleershot.com
+                hello@clearshot.com
               </p>
               <p className="flex items-center">
                 <Phone className="w-5 h-5 mr-3 text-primary-400" />
@@ -125,7 +134,7 @@ export default function Footer() {
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-sm text-gray-400">
-              © 2025 Cleershot. All rights reserved.
+              © 2025 Clearshot. All rights reserved.
             </div>
             <div className="flex space-x-6 text-sm text-gray-400">
               {legalLinks.map((link, index) => (

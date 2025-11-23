@@ -24,12 +24,12 @@ export default function BrandTicker() {
       </div> */}
       <div className="text-center mb-12">
   {/* Small Label */}
-  <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-xs font-medium mb-4">
+  {/* <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-xs font-medium mb-4">
     <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
       <path d="M12 2L15.09 8.26L22 9L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9L8.91 8.26L12 2Z"/>
     </svg>
     Global Brands
-  </div>
+  </div> */}
 
   {/* Big Title but same size as before */}
   <h3 className="text-3xl font-bold text-gray-900 dark:text-white mb-2">

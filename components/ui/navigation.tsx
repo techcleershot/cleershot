@@ -113,7 +113,7 @@ export default function Navigation() {
                 <Button
                   onClick={() =>
                     window.open(
-                      "https://calendly.com/nimit-cleershot/30min",
+                      "https://calendly.com/nimit-Clearshot/30min",
                       "_blank"
                     )
                   }
@@ -221,7 +221,7 @@ export default function Navigation() {
                 <Button
                   onClick={() => {
                     window.open(
-                      "https://calendly.com/nimit-cleershot/30min",
+                      "https://calendly.com/nimit-Clearshot/30min",
                       "_blank"
                     );
                     setIsOpen(false);
@@ -240,7 +240,7 @@ export default function Navigation() {
                 transition={{ delay: 0.5, duration: 0.4 }}
                 className="mt-12 text-center text-gray-500 text-sm"
               >
-                <p>© 2024 Cleershot</p>
+                <p>© 2024 Clearshot</p>
                 <p className="mt-1">Transforming teams with AI</p>
               </motion.div>
             </div>
