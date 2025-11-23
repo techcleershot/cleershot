@@ -318,7 +318,7 @@ function Card({ model }: { model: Model }) {
           <button
             onClick={() =>
               window.open(
-                "https://calendly.com/nimit-cleershot/30min",
+                "https://calendly.com/nimit-Clearshot/30min",
                 "_blank"
               )
             }
@@ -531,7 +531,7 @@ export default function WaysOfEngaging({
             <button
               onClick={() =>
                 window.open(
-                  "https://calendly.com/nimit-cleershot/30min",
+                  "https://calendly.com/nimit-Clearshot/30min",
                   "_blank"
                 )
               }

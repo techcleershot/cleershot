@@ -38,7 +38,7 @@ const caseStudies = [
   },
   {
     id: 4,
-    title: "Cleershot Showreel 2024",
+    title: "Clearshot Showreel 2024",
     client: "Our Work in Action",
     result: "See our creative process",
     description: "Behind the scenes of our most impactful campaigns and the results they delivered.",

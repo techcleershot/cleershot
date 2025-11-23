@@ -1,4 +1,4 @@
-# Cleershot - Enterprise GenAI Training Platform
+# Clearshot - Enterprise GenAI Training Platform
 
 A modern Next.js application for enterprise GenAI training services, featuring contact management, career applications, and comprehensive lead tracking.
 
@@ -167,8 +167,8 @@ All sensitive configuration is handled through environment variables. See `.env.
 
 ## 📝 License
 
-Proprietary - Cleershot Technologies
+Proprietary - Clearshot Technologies
 
 ---
 
-Built with ❤️ by the Cleershot team
+Built with ❤️ by the Clearshot team

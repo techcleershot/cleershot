@@ -24,7 +24,7 @@ export default function Processes() {
               In the chaos of client demands, channel complexity, and timeline pressure - it's not talent alone that wins. It's process. Repeatable, consistent process.
             </p>
             <p className="text-gray-700 dark:text-gray-300">
-              At Cleershot, we combine technology, structure, and agile collaboration to drive performance. Every client pod is T-shaped: a cross-functional unit of strategy, content, media, and analytics — with clear ownership and shared accountability.
+              At Clearshot, we combine technology, structure, and agile collaboration to drive performance. Every client pod is T-shaped: a cross-functional unit of strategy, content, media, and analytics — with clear ownership and shared accountability.
             </p>
             <p className="font-semibold text-primary-600 dark:text-primary-400 text-xl">
               We're obsessed with systems — because good systems create consistent outcomes.

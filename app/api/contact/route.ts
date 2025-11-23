@@ -188,7 +188,7 @@ const createModernEmailTemplate = (data: z.infer<typeof insertContactSchema>) =>
     <body>
       <div class="container">
         <div class="header">
-          <h1>✨Cleershot Lead Form Submission</h1>
+          <h1>✨Clearshot Lead Form Submission</h1>
         </div>
         
         <div class="content">
@@ -260,17 +260,17 @@ const createModernEmailTemplate = (data: z.infer<typeof insertContactSchema>) =>
         
         <div class="footer">
           <div class="timestamp">
-            Received on ${new Date().toLocaleDateString('en-US', { 
-              weekday: 'long', 
-              year: 'numeric', 
-              month: 'long', 
-              day: 'numeric',
-              hour: '2-digit',
-              minute: '2-digit'
-            })}
+            Received on ${new Date().toLocaleDateString('en-US', {
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit'
+  })}
           </div>
           <div class="brand">
-            Sent from Cleershot.com/contacts.
+            Sent from Clearshot.com/contacts.
           </div>
         </div>
       </div>
@@ -307,8 +307,8 @@ export async function POST(req: NextRequest) {
     // });
     // ✅ Send modern, sleek email with Resend
     await resend.emails.send({
-      from: "Cleershot Contact <onboarding@resend.dev>", // Update this when you have a custom domain
-      to: process.env.RECEIVER_EMAIL as string,        // Now goes to nimit@cleershot.com
+      from: "Clearshot Contact <onboarding@resend.dev>", // Update this when you have a custom domain
+      to: process.env.RECEIVER_EMAIL as string,        // Now goes to nimit@Clearshot.com
       subject: `✨ New Contact: ${validatedData.name} ${validatedData.company ? `from ${validatedData.company}` : ''}`,
       html: createModernEmailTemplate(validatedData),
     });
@@ -316,11 +316,11 @@ export async function POST(req: NextRequest) {
 
     //  Append to Google Sheet 
     try {
-  await appendToGoogleSheet(validatedData, "Sheet1"); // ensure sheet/tab name matches
-} catch (sheetError) {
-  console.error("Google Sheet append error details:", sheetError);
-  throw sheetError; // throw the actual error so it shows up in logs
-}
+      await appendToGoogleSheet(validatedData, "Sheet1"); // ensure sheet/tab name matches
+    } catch (sheetError) {
+      console.error("Google Sheet append error details:", sheetError);
+      throw sheetError; // throw the actual error so it shows up in logs
+    }
 
     return NextResponse.json(
       {
@@ -344,7 +344,7 @@ export async function POST(req: NextRequest) {
 
     console.error("Unexpected error in POST /api/contact:", error);
 
-    
+
     return NextResponse.json(
       {
         success: false,

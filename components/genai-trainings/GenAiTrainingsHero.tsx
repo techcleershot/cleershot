@@ -31,7 +31,7 @@ export default function GenAITrainingsHero() {
         className="inline-flex items-center px-4 py-2 rounded-full bg-purple-500/10 border border-purple-400/30 text-purple-300 text-sm font-medium mb-6 backdrop-blur-md shadow-lg"
       >
         <Brain className="w-4 h-4 mr-2" aria-hidden="true" />
-        GenAI Trainings by Cleershot
+        GenAI Trainings by Clearshot
       </motion.span>
 
       <motion.h1

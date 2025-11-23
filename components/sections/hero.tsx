@@ -39,7 +39,7 @@
 //   return (
 //     <section
 //       className={`relative min-h-[72vh] sm:min-h-[78vh] md:min-h-[82vh] lg:min-h-screen flex flex-col overflow-hidden pt-16 sm:pt-24 md:pt-28 pb-[max(5rem,env(safe-area-inset-bottom))] ${className}`}
-//       aria-label="Cleershot hero" id='hero'
+//       aria-label="Clearshot hero" id='hero'
 //     >
 //       {/* Background video (Drive direct URL) */}
 //       <video
@@ -123,7 +123,7 @@
 //                 <span style={{ color: "white" }}>.</span>
 //               </h2>
 //               <p className="text-base sm:text-lg text-zinc-300 max-w-[36ch] mt-4 sm:mt-6">
-//                 Get a Cleershot at growth,<br className="hidden sm:block" /> one day at a time.
+//                 Get a Clearshot at growth,<br className="hidden sm:block" /> one day at a time.
 //               </p>
 //             </div>
 
@@ -304,7 +304,7 @@ export default function Hero({ className = "", nextId = "services" }: HeroProps)
   return (
     <section
       className={`relative min-h-[72vh] sm:min-h-[78vh] md:min-h-[82vh] lg:min-h-screen flex flex-col overflow-hidden pt-16 sm:pt-24 md:pt-28 pb-[max(5rem,env(safe-area-inset-bottom))] ${className}`}
-      aria-label="Cleershot hero" id='hero'
+      aria-label="Clearshot hero" id='hero'
     >
       {/* Background video (Drive direct URL) */}
       <video
@@ -388,7 +388,7 @@ export default function Hero({ className = "", nextId = "services" }: HeroProps)
                 <span style={{ color: "white" }}>.</span>
               </h2>
               <p className="text-base sm:text-lg text-zinc-300 max-w-[36ch] mt-4 sm:mt-6">
-                Get a Cleershot at growth,<br className="hidden sm:block" /> one day at a time.
+                Get a Clearshot at growth,<br className="hidden sm:block" /> one day at a time.
               </p>
             </div>
 
@@ -558,7 +558,7 @@ function RotatingLine({ lines }: RotatingLineProps) {
               key={index}
             />
             <div className="text-xs text-purple-300/60 font-mono tracking-wider">
-              CLEERSHOT
+              CLEARSHOT
             </div>
           </div>
         </div>

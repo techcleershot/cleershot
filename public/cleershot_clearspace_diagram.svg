@@ -17,7 +17,7 @@
   <polyline points="90,195 140,145 190,195"  fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
 
   <text x="310" y="237" font-family="Space Grotesk, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="160" font-weight="700" fill="url(#textGradient)" letter-spacing="0.5"> Cleershot </text>
+        font-size="160" font-weight="700" fill="url(#textGradient)" letter-spacing="0.5"> Clearshot </text>
 
   <g fill="none" stroke="#7A7A7A" stroke-dasharray="8 6" stroke-width="2">
     <rect x="80" y="80" width="840" height="240" rx="8"/>

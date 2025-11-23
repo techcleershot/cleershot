@@ -17,6 +17,6 @@
   <polyline points="400.0,315 450.0,265 500.0,315"  fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
 
   <text x="190.0" y="700" font-family="Space Grotesk, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="200" font-weight="700" fill="url(#textGradient)" letter-spacing="0.5"> Cleershot </text>
+        font-size="200" font-weight="700" fill="url(#textGradient)" letter-spacing="0.5"> Clearshot </text>
 
 </svg>

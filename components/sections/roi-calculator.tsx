@@ -99,7 +99,7 @@ export default function ROICalculator() {
 
           <div className="text-center mt-8">
             <Button
-              onClick={() => window.open('https://calendly.com/nimit-cleershot/30min', '_blank')}
+              onClick={() => window.open('https://calendly.com/nimit-Clearshot/30min', '_blank')}
               className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full"
             >
               Get Your Custom ROI Analysis
